@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anime Character Showcase</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI;
+}
+
+body{
+    height:100vh;
+    background:linear-gradient(135deg,#141e30,#243b55);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* Navbar */
+
+nav{
+    width:100%;
+    padding:20px;
+    text-align:center;
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+/* Container */
+
+.container{
+    display:flex;
+    gap:40px;
+    margin-top:50px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+/* Card */
+
+.card{
+    width:260px;
+    height:360px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    overflow:hidden;
+    position:relative;
+    transition:0.5s;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.05);
+    box-shadow:0 0 25px #00eaff;
+}
+
+.card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* Content */
+
+.content{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    background:rgba(0,0,0,0.6);
+    color:white;
+    text-align:center;
+    padding:15px;
+    transform:translateY(100%);
+    transition:0.5s;
+}
+
+.card:hover .content{
+    transform:translateY(0);
+}
+
+</style>
+
+</head>
+<body>
+
+<nav>🔥 AnimeVerse UI</nav>
+
+<section class="container">
+
+<div class="card">
+    <img src="sakura.jpeg">
+    <div class="content">
+        <h2>Sakura</h2>
+        <p>Wind Breaker</p>
+    </div>
+</div>
+
+<div class="card">
+    <img src="zoro.avif">
+    <div class="content">
+        <h2>Roronoa Zoro</h2>
+        <p>One Piece</p>
+    </div>
+</div>
+
+<div class="card">
+    <img src="Hinata.webp">
+    <div class="content">
+        <h2>Hinata Hyuga</h2>
+        <p>Naruto</p>
+    </div>
+</div>
+
+</section>
+
+</body>
+</html>
